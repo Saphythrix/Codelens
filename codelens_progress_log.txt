@@ -1,0 +1,21 @@
+==================================================
+CODELENS - CAMPAIGN PROGRESS LOG
+==================================================
+Target Languages : Python + Java
+Architecture     : Local Folder & GitHub Repo RAG + Agent
+
+[CLEARED] LEVEL 1: SPAWN POINT
+- Built: Project folder (codelens/), virtual environment (.venv), Git repo.
+- Built: .gitignore and .env for secret hygiene.
+- Built: app/config.py with get_llm() factory (Gemini + Groq switchboard).
+- Learned: Factory Pattern for swappable LLMs, temperature=0 for deterministic coding tasks.
+- Verification: Both Gemini and Groq providers tested and returning responses.
+
+[CLEARED] LEVEL 2: THE SCANNER
+- Built: app/ingestion/scanner.py for local folders and GitHub URLs.
+- Learned: Junk filtering (IGNORE_DIRS), shallow cloning (--depth 1), SHA-256 content hashing.
+- Verification: Scanned 3 clean local files (Python + Markdown) and 51 clean files from spring-petclinic (Java + Markdown).
+
+[IN PROGRESS] LEVEL 3: THE CODE SURGEON
+- Goal: Parse Python and Java files into real functions, methods, and classes using Tree-sitter AST with exact start/end line numbers.
+==================================================
